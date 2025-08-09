@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de Phosphor Icons para un look más profesional -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="main-container">
+        <header class="dashboard-header">
+            <div class="logo">
+                <i class="ph-fill ph-shield-check"></i>
+                <span>AuthApp</span>
+            </div>
+            <div class="user-menu">
+                <span id="user-email-header">cargando...</span>
+                <button id="logout-btn" class="btn-logout">
+                    <i class="ph-bold ph-sign-out"></i>
+                    <span>Cerrar Sesión</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="dashboard-content">
+            <div class="welcome-banner">
+                <h1 id="welcome-message">Bienvenido de nuevo</h1>
+                <p>Aquí tienes un resumen de tu actividad reciente en la plataforma.</p>
+            </div>
+
+            <div class="content-grid">
+                <!-- Columna Izquierda: Perfil -->
+                <div class="card profile-card">
+                    <div class="card-header">
+                        <i class="ph ph-user-circle"></i>
+                        <h2>Tu Perfil</h2>
+                    </div>
+                    <div id="profile-info" class="card-content">
+                        <div class="skeleton-loader"></div>
+                        <div class="skeleton-loader"></div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Actividad -->
+                <div class="card activity-card">
+                    <div class="card-header">
+                        <i class="ph ph-clock-counter-clockwise"></i>
+                        <h2>Actividad Reciente</h2>
+                    </div>
+                    <div id="activity-feed" class="card-content">
+                         <div class="skeleton-loader"></div>
+                         <div class="skeleton-loader"></div>
+                         <div class="skeleton-loader"></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>
