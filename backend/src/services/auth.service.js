@@ -1,4 +1,4 @@
-import users from '../data/users.db.js';
+
 import { User } from '../models/user.model.js';
 import { ApiError } from '../utils/ApiError.js';
 import { tokenService } from './token.service.js';
